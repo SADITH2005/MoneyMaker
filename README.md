@@ -44,6 +44,7 @@ A premium, modern React Native (Expo) mobile application designed for shift work
 
 ```text
 SalaryMaker/
+├── FULL APK/              # Pre-compiled Android release binary (moneymaker.apk)
 ├── assets/                # App icons, splash screens, and README banner
 │   └── images/
 │       └── readme-banner.png
@@ -64,6 +65,14 @@ SalaryMaker/
 ├── eas.json               # Expo Application Services configuration
 └── package.json           # Scripts and dependency matrix
 ```
+
+---
+
+## 📱 Pre-compiled Android APK
+
+For quick deployment and testing on physical Android devices, a pre-compiled Release APK has been built and included directly in the repository:
+* **Location**: [/FULL APK/moneymaker.apk](file:///d:/salary/SalaryMaker/FULL%20APK/moneymaker.apk)
+* **Installation**: Download the `moneymaker.apk` file to your Android phone, enable installation from unknown sources in settings, and open the file to install the app.
 
 ---
 
@@ -96,6 +105,15 @@ npx expo start --android
 npx expo start --web
 ```
 
+### 4. Configure Google Calendar API (Optional)
+To fetch Sri Lankan public holidays dynamically:
+1. Obtain an API Key from the [Google Cloud Console](https://console.cloud.google.com/).
+2. Enable the Google Calendar API for your project.
+3. Open [src/utils/calendarApi.js](file:///d:/salary/SalaryMaker/src/utils/calendarApi.js) and replace the placeholder `GOOGLE_API_KEY` on line 4 with your credentials:
+   ```javascript
+   const GOOGLE_API_KEY = "YOUR_GOOGLE_API_KEY_HERE";
+   ```
+
 ---
 
 ## 🛡️ License
@@ -105,4 +123,4 @@ This project is licensed under the **MIT License**. You are free to copy, modify
 ---
 
 ## 🔍 SEO Meta & Search Discovery
-`Salary Calculator` · `React Native` · `Expo App` · `Overtime Tracker` · `Shift Log` · `Sri Lanka EPF ETF` · `LKR Salary Manager` · `Attendance Logger` · `Personal Finance App` · `Daily Wage Tracker`
+`Salary Calculator` · `React Native` · `Expo App` · `Overtime Tracker` · `Shift Log` · `Sri Lanka EPF ETF` · `LKR Salary Manager` · `Attendance Logger` · `Personal Finance App` · `Daily Wage Tracker` · `Download Android APK` · `Google Calendar API Integration` · `Sri Lankan Public Holidays`
